@@ -194,6 +194,8 @@ The following screenshots are available in the project's GitHub screenshots fold
 - [Step 28.44–28.45 — Platform rapid attempt analysis](screenshots/step-28-44-45-platform-rapid-attempt-analysis.png)
 - [Step 28.46 — Category counts by platform](screenshots/step-28-46-category-counts-by-platform.png)
 - [Step 28.47 — Overall authentication category summary](screenshots/step-28-47-overall-authentication-category-summary.png)
+- [Complete Linux authentication timing statistics](screenshots/linux-authentication-complete-timing-statistics.png)
+- [Original Linux authentication event timestamps and gaps](screenshots/linux-authentication-event-timestamps-and-gaps.png)
 
 ## Key Learning Outcomes
 
