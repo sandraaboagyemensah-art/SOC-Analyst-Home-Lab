@@ -222,49 +222,34 @@ This project demonstrates practical experience with:
 
 ## 11. Project Outcome
 
-The initial SOC home lab architecture was established using four virtual machines running within Oracle VirtualBox.
+Successfully established a multi-system cybersecurity home lab using Oracle VirtualBox and Splunk Enterprise to develop practical Security Operations Center (SOC) Analyst skills.
 
-The Splunk server was configured as the centralized log collection and analysis destination. Splunk Universal Forwarders were installed on all three endpoint machines, and their services were verified as running.
+The lab includes Windows and Linux virtual machines connected to a dedicated host-only network, with security event forwarding configured to a centralized Splunk server.
 
-This established the infrastructure needed for centralized security monitoring and subsequent SOC investigation projects.
+Through this portfolio, I completed several hands-on security monitoring and investigation projects:
 
-### Subsequent Project Achievements
+- **Project 01 – Network Inventory and Lab Setup:** Established the virtual lab environment, documented network configurations, identified virtual machine IP addresses, and verified connectivity between systems.
 
-The lab infrastructure was subsequently used to support the following projects:
+- **Project 02 – Splunk Configuration:** Installed and configured Splunk Enterprise, connected Windows and Linux Universal Forwarders, configured log forwarding, and verified that endpoint security events were reaching the centralized Splunk server.
 
-**Project 02: Splunk Enterprise Configuration and Windows Security Monitoring**
+- **Project 03 – Windows Failed-Login Detection:** Investigated Windows Security Event ID 4625, identified failed authentication attempts, developed Splunk searches to detect suspicious login activity, and created detection summaries and alerts.
 
-Focused on configuring Splunk Enterprise and developing the foundation for Windows security event monitoring.
+- **Project 04 – Windows and Linux Security Event Correlation:** Combined Windows and Linux authentication events in Splunk, classified authentication origins, investigated failed-login patterns, calculated authentication event timing, and compared rapid-attempt activity across both operating systems.
 
-**Project 03: Linux Security Monitoring**
+The completed projects provided practical experience with:
 
-Focused on collecting and investigating Linux security events, including authentication activity.
+- Splunk Enterprise and Search Processing Language (SPL).
+- Windows Security Event Logs and Linux authentication logs.
+- Universal Forwarder configuration and centralized log collection.
+- Failed-login detection and authentication monitoring.
+- Cross-platform security event correlation.
+- Time-based authentication analysis and suspicious activity investigation.
+- Security monitoring dashboards, statistics, and visualizations.
+- Documenting investigation findings and maintaining technical evidence in GitHub.
 
-**Project 04: Windows and Linux Security Event Correlation**
+This home lab demonstrates my developing ability to collect, monitor, investigate, and analyze security events across Windows and Linux environments.
 
-Used Splunk Enterprise to investigate and correlate Windows Security and Kali Linux authentication events.
-
-Verified Project 04 findings included:
-
-- Five failed-authentication events identified across Windows and Linux.
-- Four Linux authentication failures and one Windows failed-logon event.
-- Windows Security Event ID `4625` used to identify failed Windows logons.
-- Linux authentication failures identified using the `linux:auth` sourcetype.
-- Two rapid authentication attempts identified using a 60-second timing threshold.
-- An overall rapid-attempt percentage of 40.00%.
-- Cross-platform event classification using Splunk Search Processing Language (SPL).
-
-The investigation demonstrated practical use of Splunk to search, correlate, classify, and analyze authentication activity across different operating systems.
-
-The 60-second threshold was used as an investigation and triage guideline, not as standalone proof of malicious activity.
-
-### Overall Outcome
-
-Project 01 established the virtual infrastructure that supported the development of a multi-platform SOC analyst home lab.
-
-The subsequent projects demonstrated how this infrastructure could be used for centralized log analysis, Windows and Linux security monitoring, and cross-platform authentication investigations.
-
-Together, these projects provide a practical foundation for further SOC analyst training, detection engineering, security event correlation, and incident investigation.
+It also provides a practical foundation for continuing my development toward a **Tier 1 SOC Analyst / Junior Security Analyst** role.
 ## 12. Future Improvements
 
 Potential improvements to the lab include:
